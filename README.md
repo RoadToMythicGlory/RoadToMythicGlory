@@ -73,7 +73,7 @@ Tools that go **live on air**
 
 - 23 MVPs shipped
 - 7 stacks in production
-- Base44 + custom engineering
+- custom engineering
 - Idea → production in weeks
 
 </td>
