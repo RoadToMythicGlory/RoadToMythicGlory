@@ -4,7 +4,7 @@
 
 ### Founder-builder · Broadcast AI · Live Production Tools
 
-**23 shipped MVPs in 15 months** — from a Sport 5 live encoder to a full broadcast operations AI platform.
+**23 shipped MVPs in 15 months** — from a gaming live encoder to a full broadcast operations AI platform.
 
 [![Website](https://img.shields.io/badge/Website-Idanmagor.com-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://idanmagor.com)
 [![GitHub](https://img.shields.io/badge/GitHub-RoadToMythicGlory-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RoadToMythicGlory)
