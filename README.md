@@ -35,7 +35,7 @@ Capture → Encode → Route → Automate → Operate with AI
 | [**EZMCR**](https://github.com/RoadToMythicGlory/EZMCR) | MCR automation — IRD config, events, satellite feeds | Electron, React, TypeScript, SQLite |
 | [**Mcr-Planner_AI**](https://github.com/RoadToMythicGlory/Mcr-Planner_AI) | Offline broadcast planning + natural-language AI assistant | Python |
 | [**Designer**](https://github.com/RoadToMythicGlory/Designer) | Enterprise sports media production planning | FastAPI, PyQt6 |
-| **rge-warehouse** | Broadcast equipment warehouse platform (client delivery) | TypeScript |
+| **Broadcast Warehouse** | Broadcast equipment warehouse platform (client delivery) | TypeScript |
 | **Lancelot Platform** | AI agents for broadcast ops — SDR, reporting, routing, shifts | Next.js, GraphQL, TypeScript |
 
 ---
@@ -101,7 +101,7 @@ Tools that go **live on air**
 2024 Sep   First shipped project
 2025 Jun   Builder burst — 5 MVPs in one week
 2026 Q1    MCR Planner AI + Lancelot AI platform
-2026 Q2    EZMCR, RGE Warehouse, AI agents, galahad-encoder
+2026 Q2    EZMCR, Broadcast Warehouse, AI agents, galahad-encoder
 2026 Jul   Sport 5 production encoder public on GitHub
 ```
 
