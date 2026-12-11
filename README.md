@@ -17,7 +17,7 @@
 
 I ship production software for **live broadcast** — low-latency video pipelines, MCR automation, and AI agents that run real operations workflows.
 
-Most teams take years to get one tool on air. I built **23 MVPs in ~15 months**, including production systems for **Sport 5 Israel** and client delivery for **Dreams Communication Technologies**.
+Most teams take years to get one tool on air. I built **23 MVPs in ~15 months**, including production systems for live sports broadcasters and client delivery for **Dreams Communication Technologies**.
 
 ```text
 Capture → Encode → Route → Automate → Operate with AI
@@ -31,7 +31,7 @@ Capture → Encode → Route → Automate → Operate with AI
 
 | Project | Role | Stack |
 | --- | --- | --- |
-| [**galahad-encoder**](https://github.com/RoadToMythicGlory/galahad-encoder) | Production Windows encoder for Sport 5 live games | Rust, Tauri, FFmpeg, SRT, GStreamer ST 2110 |
+| [**galahad-encoder**](https://github.com/RoadToMythicGlory/galahad-encoder) | Production Windows encoder for live sports | Rust, Tauri, FFmpeg, SRT, GStreamer ST 2110 |
 | [**EZMCR**](https://github.com/RoadToMythicGlory/EZMCR) | MCR automation — IRD config, events, satellite feeds | Electron, React, TypeScript, SQLite |
 | [**Mcr-Planner_AI**](https://github.com/RoadToMythicGlory/Mcr-Planner_AI) | Offline broadcast planning + natural-language AI assistant | Python |
 | [**Designer**](https://github.com/RoadToMythicGlory/Designer) | Enterprise sports media production planning | FastAPI, PyQt6 |
@@ -102,7 +102,7 @@ Tools that go **live on air**
 2025 Jun   Builder burst — 5 MVPs in one week
 2026 Q1    MCR Planner AI + Lancelot AI platform
 2026 Q2    EZMCR, Broadcast Warehouse, AI agents, galahad-encoder
-2026 Jul   Sport 5 production encoder public on GitHub
+2026 Jul   Live sports production encoder public on GitHub
 ```
 
 ---
@@ -120,7 +120,7 @@ Tools that go **live on air**
 
 ## Currently Focused On
 
-- **Galahad Encoder** — production live-game encoding for Sport 5
+- **Galahad Encoder** — production live-game encoding
 - **Lancelot** — AI platform for broadcast operations
 - **Excalibur** — autonomous live routing / scene direction
 
